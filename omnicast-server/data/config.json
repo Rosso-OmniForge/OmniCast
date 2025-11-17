@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "AAA-BBB-CCC-DDD-EEE",
+    "title": "Video Screen 1 Vertical",
+    "deviceID": "DEVICE-001",
+    "pageType": "video",
+    "videos": ["AlAnsaar_Events_Main.mp4", "Day_3_Reel_2.mp4"]
+  },
+    {
+    "slug": "AAA-BBB-CCC-DDD-FFF",
+    "title": "Video Screen 2 Vertical",
+    "deviceID": "DEVICE-002",
+    "pageType": "video",
+    "videos": ["AlAnsaar_Events_Main.mp4", "Day_3_Reel_2.mp4"]
+  },
+    {
+    "slug": "AAA-BBB-CCC-DDD-GGG",
+    "title": "Video Screen 3 Vertical",
+    "deviceID": "DEVICE-003",
+    "pageType": "video",
+    "videos": ["AlAnsaar_Events_Main.mp4", "Day_3_Reel_2.mp4"]
+  },
+  {
+    "slug": "AAA-BBB-CCC-DDD-HHH",
+    "title": "Desk Menu All Screens",
+    "deviceID": "DEVICE-004",
+    "pageType": "image",
+    "images": [
+      { "src": "_MG_2764.jpg", "duration": 5000 },
+      { "src": "_MG_2767.jpg", "duration": 3000 }
+    ]
+  },
+  {
+    "slug": "AAA-BBB-CCC-DDD-III",
+    "title": "Waiting Area Screen",
+    "deviceID": "DEVICE-005",
+    "pageType": "image",
+    "images": [
+      { "src": "_MG_2773.jpg", "duration": 5000 },
+      { "src": "_MG_2780.jpg", "duration": 3000 }
+    ]
+  },
+  {
+    "slug": "AAA-BBB-CCC-DDD-JJJ",
+    "title": "Menu_1",
+    "deviceID": "DEVICE-006",
+    "pageType": "menu",
+    "htmlContent": "<h1>Our Menu</h1><p>Check out our delicious food!</p>"
+  },
+  {
+    "slug": "AAA-BBB-CCC-DDD-KKK",
+    "title": "Menu_2",
+    "deviceID": "DEVICE-007",
+    "pageType": "menu",
+    "htmlContent": "<h1>Our Menu</h1><p>Check out our delicious food!</p>"
+  },
+  {
+    "slug": "AAA-BBB-CCC-DDD-LLL",
+    "title": "Menu_3",
+    "deviceID": "DEVICE-008",
+    "pageType": "menu",
+    "htmlContent": "<h1>Our Menu</h1><p>Check out our delicious food!</p>"
+  },
+  {
+    "slug": "AAA-BBB-CCC-DDD-MMM",
+    "title": "Menu_4",
+    "deviceID": "DEVICE-009",
+    "pageType": "menu",
+    "htmlContent": "<h1>Our Menu</h1><p>Check out our delicious food!</p>"
+  },
+  {
+    "slug": "AAA-BBB-CCC-DDD-NNN",
+    "title": "Menu_5",
+    "deviceID": "DEVICE-010",
+    "pageType": "menu",
+    "htmlContent": "<h1>Our Menu</h1><p>Check out our delicious food!</p>"
+  }
+]

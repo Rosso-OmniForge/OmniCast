@@ -1,0 +1,8 @@
+# Media files
+/omnicast-server/public/Video/*
+/omnicast-server/public/images/*
+
+# Next.js build output and dependencies
+/omnicast-server/.next
+/omnicast-server/node_modules
+
